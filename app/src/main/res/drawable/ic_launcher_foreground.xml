@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer energy glowing arc ring -->
+    <path
+        android:pathData="M 54 24 A 30 30 0 1 0 54 84 A 30 30 0 1 0 54 24"
+        android:strokeColor="#00FFCC"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000" />
+
+    <!-- Secondary concentrated inner energy orbit -->
+    <path
+        android:pathData="M 54 36 A 18 18 0 1 0 54 72 A 18 18 0 1 0 54 36"
+        android:strokeColor="#00D2FF"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+
+    <!-- Circular reactor center point core -->
+    <path
+        android:pathData="M 54 46 A 8 8 0 1 0 54 62 A 8 8 0 1 0 54 46"
+        android:fillColor="#FFFFFF" />
+
+</vector>

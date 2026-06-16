@@ -1,0 +1,6 @@
+{
+  "name": "NeCo",
+  "description": "A futuristic, highly functional AI Personal Assistant inspired by Jarvis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
